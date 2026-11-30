@@ -1,0 +1,138 @@
+requirement_id,title,priority,status,source,change_request,open_decision,feasibility_metric,design_path_proposed,test_case_id,acceptance_scenarios,verification_method,delivery_substage,supporting_substages,test_status
+FR-AUTH-001,Registration,Must,Proposed (CR-004),FS §11.1; CR-004,CR-004,D-07,,apps/api/src/edi_api/api/v1/endpoints/auth.py,TC-FR-AUTH-001,AT-01,Test,BE-02,Frontend,Not written
+FR-AUTH-002,Sign in,Must,Baseline,FS §11.1,,,,apps/api/src/edi_api/api/v1/endpoints/auth.py,TC-FR-AUTH-002,AT-01,Test,BE-02,Frontend,Not written
+FR-AUTH-003,Sign out,Must,Baseline,FS §11.1,,,,apps/api/src/edi_api/api/v1/endpoints/auth.py,TC-FR-AUTH-003,AT-01,Test,BE-02,Frontend,Not written
+FR-AUTH-004,Session expiry and renewal,Must,Baseline; value pending D-07,FS §7,,D-07,,apps/api/src/edi_api/api/v1/endpoints/auth.py,TC-FR-AUTH-004,AT-01,Test,BE-02,Frontend,Not written
+FR-AUTH-005,Change password,Should,Proposed (CR-004),CR-004,CR-004,,,apps/api/src/edi_api/api/v1/endpoints/auth.py,TC-FR-AUTH-005,AT-01,Test,BE-02,Frontend,Not written
+FR-WS-001,Create workspace,Must,Baseline,FS §11.1,,,,apps/api/src/edi_api/services,TC-FR-WS-001,AT-02,Test,BE-02,Frontend,Not written
+FR-WS-002,List and select workspace,Must,Baseline,FS §11.1,,,,apps/api/src/edi_api/services,TC-FR-WS-002,AT-02,Test,BE-02,Frontend,Not written
+FR-WS-003,Add member,Must,Proposed (CR-004),FS §11.1; CR-004,CR-004,,,apps/api/src/edi_api/services,TC-FR-WS-003,AT-02,Test,BE-02,Frontend,Not written
+FR-WS-004,Change role and remove member,Must,Baseline,FS §11.1,,,,apps/api/src/edi_api/services,TC-FR-WS-004,AT-02,Test,BE-02,Frontend,Not written
+FR-WS-005,Role permissions,Must,Baseline; value pending D-11,FS §7,,D-11,,apps/api/src/edi_api/core/security.py,TC-FR-WS-005,AT-02;AT-14,Test,BE-02,,Not written
+FR-WS-006,External processing setting,Must,Baseline; value pending D-04,FS §7,,D-04,,apps/api/src/edi_api/services,TC-FR-WS-006,AT-09;AT-10,Test,BE-02,RAG+KG;Frontend,Not written
+FR-UPL-001,Upload documents,Must,Baseline,FS §11.2,,,,apps/api/src/edi_api/api/v1/endpoints/documents.py,TC-FR-UPL-001,AT-03,Test,BE-03,Frontend,Not written
+FR-UPL-002,Type and signature check,Must,Baseline,FS §7; S02,,,S02,packages/document_processing/src/edi_document_processing,TC-FR-UPL-002,AT-04,Test,ML-01,Backend,Not written
+FR-UPL-003,Size and page limits,Must,Baseline; value pending D-08,FS §7; Q7,,D-08,,apps/api/src/edi_api/api/v1/endpoints/documents.py,TC-FR-UPL-003,AT-04,Test,BE-03,ML,Not written
+FR-UPL-004,Empty and unsafe files,Must,Baseline,FS §7; S02,,,S02,packages/document_processing/src/edi_document_processing,TC-FR-UPL-004,AT-04,Test,ML-01,Backend,Not written
+FR-UPL-005,Duplicate detection,Must,Baseline,FS §11.2,,,,apps/api/src/edi_api/api/v1/endpoints/documents.py,TC-FR-UPL-005,AT-03,Test,BE-03,Frontend,Not written
+FR-UPL-006,Safe storage,Must,Baseline,FS §7,,,,apps/api/src/edi_api/services,TC-FR-UPL-006,AT-04;AT-14,Test,BE-03,,Not written
+FR-UPL-007,Capacity limits,Must,Proposed (CR-005),FS §13; CR-005,CR-005,,,apps/worker/src/edi_worker,TC-FR-UPL-007,AT-04,Test,BE-04,ML,Not written
+FR-DOC-001,Lifecycle states,Must,Baseline,FS §11.3,,,,apps/worker/src/edi_worker,TC-FR-DOC-001,AT-03,Test,BE-04,ML,Not written
+FR-DOC-002,Observe processing,Must,Baseline,FS §11.3,,,,apps/api/src/edi_api/api/v1/endpoints/documents.py,TC-FR-DOC-002,AT-03,Test,BE-03,Frontend,Not written
+FR-DOC-003,Failure reason,Must,Baseline,FS §11.3,,,,apps/worker/src/edi_worker,TC-FR-DOC-003,AT-04;AT-05,Test,BE-04,ML;Frontend,Not written
+FR-DOC-004,Automatic retry,Must,Baseline,FS §5.2,,,,apps/worker/src/edi_worker,TC-FR-DOC-004,AT-05,Test,BE-04,,Not written
+FR-DOC-005,Manual retry,Must,Baseline,FS §11.3,,,,apps/api/src/edi_api/api/v1/endpoints/documents.py,TC-FR-DOC-005,AT-05,Test,BE-04,Frontend,Not written
+FR-DOC-006,"Idempotent, recoverable jobs",Must,Baseline,FS §11.3; S13,,,S13,apps/worker/src/edi_worker,TC-FR-DOC-006,AT-05,Test,BE-04,ML;RAG+KG,Not written
+FR-DOC-007,List and inspect documents,Must,Proposed (CR-008),FS §11.3-4; CR-008,CR-008,,,apps/api/src/edi_api/api/v1/endpoints/documents.py,TC-FR-DOC-007,AT-06,Test,BE-03,Frontend,Not written
+FR-EXT-001,PDF extraction,Must,Baseline; value pending D-03,FS §3.2; S01,,D-03,S01,packages/document_processing/src/edi_document_processing,TC-FR-EXT-001,AT-03,Test,ML-01,,Not written
+FR-EXT-002,DOCX extraction,Must,Baseline,FS §3.2; S01,,,S01,packages/document_processing/src/edi_document_processing,TC-FR-EXT-002,AT-03,Test,ML-01,,Not written
+FR-EXT-003,TXT extraction,Must,Baseline,FS §3.2; S01,,,S01,packages/document_processing/src/edi_document_processing,TC-FR-EXT-003,AT-03,Test,ML-01,,Not written
+FR-EXT-004,Unusable and partial content,Must,Baseline,FS §3.2,,,,packages/document_processing/src/edi_document_processing,TC-FR-EXT-004,AT-04,Test,ML-01,,Not written
+FR-EXT-005,Parser isolation,Must,Baseline; value pending D-08,FS §7; S02,,D-08,S02,apps/worker/src/edi_worker,TC-FR-EXT-005,AT-04,Test,BE-04,ML,Not written
+FR-EXT-006,Chunking with provenance,Must,Baseline,FS §3.2,,,,packages/rag/src/edi_rag/chunking,TC-FR-EXT-006,AT-03,Test,RAG-01,,Not written
+FR-TOP-001,Document-level topic model,Must,Baseline,FS §3.3,,,,packages/ml/src/edi_ml/topic_models,TC-FR-TOP-001,AT-07,Test,ML-03,,Not written
+FR-TOP-002,Small-corpus behaviour,Must,Baseline,FS §6.1,,,,packages/ml/src/edi_ml/topic_models,TC-FR-TOP-002,AT-07,Test,ML-03,Frontend,Not written
+FR-TOP-003,Refresh topics,Must,Baseline,FS §9,,,,packages/ml/src/edi_ml/topic_models,TC-FR-TOP-003,AT-07,Test,BE-04,ML;Frontend,Not written
+FR-TOP-004,Browse topic groups,Must,Baseline,FS §11.5,,,,apps/api/src/edi_api/api/v1/endpoints,TC-FR-TOP-004,AT-07,Test,BE-03,Frontend,Not written
+FR-IDX-001,Local embeddings,Must,Baseline,FS §3.2,,,,packages/rag/src/edi_rag/embeddings,TC-FR-IDX-001,AT-03,Test,RAG-02,,Not written
+FR-IDX-002,Full-text index,Must,Baseline,FS §3.2,,,,packages/rag/src/edi_rag/vector_store,TC-FR-IDX-002,AT-08,Test,RAG-03,,Not written
+FR-IDX-003,Atomic visibility,Must,Baseline,FS §11.3,,,,packages/rag/src/edi_rag/vector_store,TC-FR-IDX-003,AT-08,Test,RAG-03,,Not written
+FR-IDX-004,Reindex,Should,Baseline,FS §6.2,,,,packages/rag/src/edi_rag/vector_store,TC-FR-IDX-004,AT-15,Test,RAG-03,Backend,Not written
+FR-SRCH-001,Hybrid search,Must,Baseline,FS §11.6,,,,packages/rag/src/edi_rag/retrieval,TC-FR-SRCH-001,AT-08,Test,RAG-03,Backend;Frontend,Not written
+FR-SRCH-002,Filters,Must,Proposed (CR-008),CR-008,CR-008,,,packages/rag/src/edi_rag/retrieval,TC-FR-SRCH-002,AT-08,Test,RAG-03,Backend;Frontend,Not written
+FR-SRCH-003,Result limits,Must,Baseline,FS §9,,,,apps/api/src/edi_api/api/v1/endpoints/search.py,TC-FR-SRCH-003,AT-08,Test,BE-05,RAG+KG,Not written
+FR-CHAT-001,Ask a question,Must,Baseline,FS §11.7; CL-05,,,,packages/rag/src/edi_rag/generation,TC-FR-CHAT-001,AT-09,Test,RAG-05,Backend;Frontend,Not written
+FR-CHAT-002,Answer outcome,Must,Baseline,FS §6.3,,,S06,packages/rag/src/edi_rag/generation,TC-FR-CHAT-002,AT-09,Test,RAG-05,Frontend,Not written
+FR-CHAT-003,Streaming over SSE,Must,Baseline; value pending D-13,FS §6.3; Q18,,D-13,,apps/api/src/edi_api/api/v1/endpoints/chat.py,TC-FR-CHAT-003,AT-09,Test,BE-05,RAG+KG;Frontend,Not written
+FR-CHAT-004,Interrupted streams,Must,Baseline,FS §11.7,,,,apps/api/src/edi_api/api/v1/endpoints/chat.py,TC-FR-CHAT-004,AT-11,Test,BE-05,Frontend,Not written
+FR-CHAT-005,Provider failures,Must,Baseline; value pending D-08,FS §5.2,,D-08,,packages/llm/src/edi_llm,TC-FR-CHAT-005,AT-11,Test,RAG-05,Backend,Not written
+FR-CHAT-006,Token budgets,Must,Baseline; value pending D-08,FS §8.3,,D-08,,packages/llm/src/edi_llm,TC-FR-CHAT-006,AT-11,Test,BE-06,RAG+KG;Frontend,Not written
+FR-CHAT-007,Answer history,Must,Proposed (CR-003),CR-003,CR-003,,,apps/api/src/edi_api/api/v1/endpoints/chat.py,TC-FR-CHAT-007,AT-09;AT-12,Test,BE-05,Frontend,Not written
+FR-CIT-001,Citation validity,Must,Baseline,FS §6.3; S04,,,S04,packages/rag/src/edi_rag/citations,TC-FR-CIT-001,AT-09;AT-10,Test,RAG-05,,Not written
+FR-CIT-002,Citation presence,Must,Baseline,FS §6.3,,,,packages/rag/src/edi_rag/citations,TC-FR-CIT-002,AT-09,Test,RAG-05,,Not written
+FR-CIT-003,Locator provenance,Must,Baseline,FS §6.3,,,S04,packages/rag/src/edi_rag/citations,TC-FR-CIT-003,AT-09,Test,RAG-05,,Not written
+FR-CIT-004,Open a citation,Must,Baseline,FS §11.7,,,,apps/api/src/edi_api/api/v1/endpoints/documents.py,TC-FR-CIT-004,AT-09;AT-13,Test,BE-03,Frontend,Not written
+FR-GRAPH-001,Request extraction,Must,Baseline; value pending D-11,FS §8.3; CL-02,,D-11,,packages/knowledge_graph/src/edi_knowledge_graph/extraction,TC-FR-GRAPH-001,AT-10,Test,BE-06,RAG+KG;Frontend,Not written
+FR-GRAPH-002,Fixed ontology,Must,Baseline; value pending D-06,FS §11.8; Q8,,D-06,,packages/knowledge_graph/src/edi_knowledge_graph/extraction,TC-FR-GRAPH-002,AT-10,Test,KG-01,,Not written
+FR-GRAPH-003,Evidence required,Must,Baseline,FS §6.3,,,,packages/knowledge_graph/src/edi_knowledge_graph/extraction,TC-FR-GRAPH-003,AT-10,Test,KG-01,,Not written
+FR-GRAPH-004,Structured output handling,Must,Baseline,FS §6.3,,,,packages/knowledge_graph/src/edi_knowledge_graph/extraction,TC-FR-GRAPH-004,AT-11,Test,KG-01,,Not written
+FR-GRAPH-005,Conservative entity merging,Must,Baseline,FS §11.8,,,,packages/knowledge_graph/src/edi_knowledge_graph/extraction,TC-FR-GRAPH-005,AT-10,Test,KG-02,,Not written
+FR-GRAPH-006,Explore entities,Must,Baseline,FS §11.8,,,,packages/knowledge_graph/src/edi_knowledge_graph/traversal,TC-FR-GRAPH-006,AT-10,Test,BE-06,RAG+KG;Frontend,Not written
+FR-FDBK-001,Rate an answer,Must,Proposed (CR-001),CR-001,CR-001,,,apps/api/src/edi_api/api/v1/endpoints,TC-FR-FDBK-001,AT-12,Test,BE-05,Frontend,Not written
+FR-FDBK-002,Review feedback,Should,Proposed (CR-001),CR-001,CR-001,,,apps/api/src/edi_api/api/v1/endpoints,TC-FR-FDBK-002,AT-12,Test,BE-05,Frontend,Not written
+FR-AUD-001,Record events,Must,Baseline,FS §7,,,,apps/api/src/edi_api/services,TC-FR-AUD-001,AT-14,Test,BE-07,,Not written
+FR-AUD-002,View audit trail,Must,Proposed (CR-002),FS §7; CR-002,CR-002,,,apps/api/src/edi_api/services,TC-FR-AUD-002,AT-14,Test,BE-07,Frontend,Not written
+FR-ADM-001,Operator commands,Must,Proposed (CR-002),CR-002,CR-002,,,scripts,TC-FR-ADM-001,AT-15,Test,BE-07,,Not written
+FR-ADM-002,Workspace status,Should,Proposed (CR-002),CR-002,CR-002,,,apps/api/src/edi_api/services,TC-FR-ADM-002,AT-15,Test,BE-07,Frontend,Not written
+FR-DEL-001,Delete document,Must,Baseline; value pending D-11,FS §7; S14,,D-11,S14,apps/api/src/edi_api/services,TC-FR-DEL-001,AT-13,Test,BE-04,Frontend,Not written
+FR-DEL-002,Cascade and redaction,Must,Baseline,FS §7; S14,,,S14,apps/api/src/edi_api/services,TC-FR-DEL-002,AT-13,Test,BE-04,RAG+KG,Not written
+FR-DEL-003,Delete workspace,Must,Baseline,FS §11.9,,,,apps/api/src/edi_api/services,TC-FR-DEL-003,AT-13,Test,BE-04,Frontend,Not written
+FR-DEL-004,Reliable deletion,Must,Baseline,FS §10 R14,,,S14,apps/api/src/edi_api/services,TC-FR-DEL-004,AT-13,Test,BE-04,,Not written
+FR-UI-001,Complete journeys,Must,Baseline,FS §11,,,,apps/web/src,TC-FR-UI-001,AT-16,Test,FE-05,,Not written
+FR-UI-002,State and error display,Must,Baseline,FS §4 M6,,,,apps/web/src,TC-FR-UI-002,AT-16;AT-11,Test,FE-05,,Not written
+NFR-PERF-001,Retrieval latency,Must,Baseline; value pending D-10,FS S10,,D-10,S10,packages/rag/src/edi_rag/retrieval,TC-NFR-PERF-001,AT-17,Test,System testing,RAG+KG,Not written
+NFR-PERF-002,First answer text,Must,Baseline; value pending D-10,FS S11,,D-10,S11,apps/api/src/edi_api/api/v1/endpoints/chat.py,TC-NFR-PERF-002,AT-17,Test,System testing,Backend,Not written
+NFR-PERF-003,Processing time,Must,Baseline; value pending D-10,FS S12,,D-10,S12,apps/worker/src/edi_worker,TC-NFR-PERF-003,AT-17,Test,System testing,ML,Not written
+NFR-PERF-004,Other API latency,Must,Proposed (CR-006),CR-006,CR-006,D-10,,apps/api/src/edi_api/api/v1,TC-NFR-PERF-004,AT-17,Test,System testing,Backend,Not written
+NFR-PERF-005,Page load,Should,Proposed (CR-006),CR-006,CR-006,D-10,,apps/web/src,TC-NFR-PERF-005,AT-17,Test,System testing,Frontend,Not written
+NFR-CONC-001,Concurrent users,Must,Baseline; value pending D-10,FS §13,,D-10,,apps/api/src/edi_api/api/v1,TC-NFR-CONC-001,AT-17,Test,System testing,,Not written
+NFR-CONC-002,Queued work,Must,Baseline,FS §9,,,S13,apps/worker/src/edi_worker,TC-NFR-CONC-002,AT-17,Test,System testing,Backend,Not written
+NFR-REL-001,No lost accepted work,Must,Baseline,FS §5.2,,,,apps/worker/src/edi_worker,TC-NFR-REL-001,AT-05;AT-13,Test,BE-04,,Not written
+NFR-REL-002,Database outage,Must,Baseline,FS §5.2,,,,infra,TC-NFR-REL-002,AT-18,Test,BE-07,,Not written
+NFR-REL-003,Redis outage,Must,Baseline; value pending D-12,FS §5.2,,D-12,,infra,TC-NFR-REL-003,AT-18,Test,BE-07,,Not written
+NFR-REL-004,Availability commitment,Must,Baseline; value pending D-10,FS §5.2,,D-10,,infra,TC-NFR-REL-004,AT-19,Inspection,System testing,,Not written
+NFR-SEC-001,Tenant isolation,Must,Baseline,FS §7; S03,,,S03,apps/api/src/edi_api/core/security.py,TC-NFR-SEC-001,AT-14,Test,BE-02,ML;RAG+KG,Not written
+NFR-SEC-002,Server-side authorization,Must,Baseline,FS §7,,,S03,apps/api/src/edi_api/core/security.py,TC-NFR-SEC-002,AT-14,Test,BE-02,,Not written
+NFR-SEC-003,Database second layer,Must,Baseline,FS §7,,,,apps/api/src/edi_api/core/security.py,TC-NFR-SEC-003,AT-14,Test,BE-02,,Not written
+NFR-SEC-004,Session and token handling,Must,Baseline; value pending D-07,FS §7,,D-07,,apps/api/src/edi_api/api/v1/endpoints/auth.py,TC-NFR-SEC-004,AT-01;AT-14,Test,BE-02,Frontend,Not written
+NFR-SEC-005,Password storage,Must,Baseline; value pending D-07,FS §7,,D-07,,apps/api/src/edi_api/api/v1/endpoints/auth.py,TC-NFR-SEC-005,AT-14,Test and inspection,BE-02,,Not written
+NFR-SEC-006,Rate limits,Must,Baseline; value pending D-08,FS §7,,D-08,,apps/api/src/edi_api/core/security.py,TC-NFR-SEC-006,AT-14,Test,BE-06,,Not written
+NFR-SEC-007,Secret handling,Must,Baseline,FS §5.2,,,,infra,TC-NFR-SEC-007,AT-19,Test and inspection,BE-01,,Not written
+NFR-SEC-008,Prompt injection resistance,Must,Baseline,FS §7,,,S02,packages/rag/src/edi_rag/generation,TC-NFR-SEC-008,AT-10,Test,RAG-05,Backend,Not written
+NFR-SEC-009,Safe rendering,Must,Baseline,FS §7,,,,apps/web/src,TC-NFR-SEC-009,AT-10;AT-16,Test,FE-03,,Not written
+NFR-SEC-010,Transport and headers,Must,Baseline,FS §7,,,,infra,TC-NFR-SEC-010,AT-19,Test,BE-01,,Not written
+NFR-SEC-011,Audit integrity,Must,Baseline,FS §7,,,,apps/api/src/edi_api/services,TC-NFR-SEC-011,AT-14,Test,BE-07,,Not written
+NFR-SEC-012,Dependency review,Must,Baseline,FS §5.2,,,,infra,TC-NFR-SEC-012,AT-19,Analysis,System testing,,Not written
+NFR-PRIV-001,Minimal disclosure,Must,Baseline; value pending D-04,FS §7,,D-04,,packages/llm/src/edi_llm,TC-NFR-PRIV-001,AT-09;AT-10,Test,RAG-05,,Not written
+NFR-PRIV-002,Data notice,Must,Baseline; value pending D-04,FS §7,,D-04,,apps/web/src,TC-NFR-PRIV-002,AT-16,Demonstration,FE-02,,Not written
+NFR-PRIV-003,Content-free logs,Must,Baseline,FS §7,,,,apps/api/src/edi_api/core/logging.py,TC-NFR-PRIV-003,AT-19,Test,BE-07,ML;RAG+KG,Not written
+NFR-ACC-001,WCAG conformance,Must,Proposed (CR-006),CR-006,CR-006,D-10,,apps/web/src,TC-NFR-ACC-001,AT-20,Test and inspection,FE-05,,Not written
+NFR-ACC-002,Keyboard and screen reader,Must,Proposed (CR-006),CR-006,CR-006,D-10,,apps/web/src,TC-NFR-ACC-002,AT-20,Demonstration,FE-05,,Not written
+NFR-USE-001,First-use task success,Should,Proposed (CR-006),CR-006,CR-006,D-10,,apps/web/src,TC-NFR-USE-001,AT-20,Demonstration,System testing,,Not written
+NFR-USE-002,Actionable errors,Must,Proposed (CR-006),CR-006,CR-006,,,apps/web/src,TC-NFR-USE-002,AT-16,Inspection,FE-05,,Not written
+NFR-MNT-001,Independent modules,Must,Baseline,Project rule 5,,,,packages/ml,TC-NFR-MNT-001,AT-19,Test,ML-01,RAG+KG,Not written
+NFR-MNT-002,Static checks and tests,Must,Proposed (CR-006),Project rule 11; CR-006,CR-006,D-10,,all,TC-NFR-MNT-002,AT-19,Analysis,System testing,ML;RAG+KG;Backend;Frontend,Not written
+NFR-MNT-003,Documentation and decisions,Must,Baseline,Project rules 3 and 15,,,,all,TC-NFR-MNT-003,AT-19,Inspection,System testing,ML;RAG+KG;Backend;Frontend,Not written
+NFR-MNT-004,Reproducible dependencies,Must,Baseline,Project rule 14,,,,infra,TC-NFR-MNT-004,AT-19,Test,BE-01,ML;Frontend,Not written
+NFR-PORT-001,Clean setup,Must,Baseline; value pending D-10,FS §5.1,,D-10,,infra,TC-NFR-PORT-001,AT-19,Demonstration,System testing,Backend,Not written
+NFR-PORT-002,Browser support,Must,Baseline,FS §3.2,,,,apps/web/src,TC-NFR-PORT-002,AT-16,Test,FE-05,,Not written
+NFR-OBS-001,Structured logs,Must,Baseline,FS §5.2,,,,apps/api/src/edi_api/core/logging.py,TC-NFR-OBS-001,AT-19,Test,BE-07,ML;RAG+KG,Not written
+NFR-OBS-002,Health checks,Must,Baseline,FS §5.2,,,,apps/api/src/edi_api/core/logging.py,TC-NFR-OBS-002,AT-18,Test,BE-07,,Not written
+NFR-OBS-003,Operational measures,Must,Baseline,FS §5.2,,,,apps/api/src/edi_api/core/logging.py,TC-NFR-OBS-003,AT-19,Test,BE-07,,Not written
+NFR-BKP-001,Backup set,Must,Baseline; value pending D-09,FS §5.2,,D-09,,infra,TC-NFR-BKP-001,AT-21,Test,BE-07,,Not written
+NFR-BKP-002,Restore,Must,Baseline,FS S15,,,S15,infra,TC-NFR-BKP-002,AT-21,Test,System testing,Backend,Not written
+NFR-BKP-003,Backup expiry,Must,Baseline; value pending D-09,FS §7; Q10,,D-09,,infra,TC-NFR-BKP-003,AT-21,Test,BE-07,,Not written
+NFR-BKP-004,Deletions after restore,Must,Proposed (CR-007),CR-007,CR-007,D-09,S14,apps/api/src/edi_api/services,TC-NFR-BKP-004,AT-21,Test,BE-07,,Not written
+DR-001,Ownership key,Must,Baseline,FS §7,,,S03,apps/api/alembic,TC-DR-001,AT-14,Test,BE-01,ML;RAG+KG,Not written
+DR-002,Provenance,Must,Baseline,FS §3.3,,,,apps/api/alembic,TC-DR-002,AT-03;AT-10,Test,ML-01,RAG+KG;Backend,Not written
+DR-003,Retention,Must,Baseline; value pending D-09,FS §7,,D-09,,apps/api/src/edi_api/services,TC-DR-003,AT-13;AT-21,Test,BE-04,,Not written
+DR-004,Timestamps and identifiers,Should,Proposed (CR-006),CR-006,CR-006,,,apps/api/alembic,TC-DR-004,AT-19,Test,BE-01,,Not written
+API-001,Versioned contract,Must,Baseline,FS §11,,,,apps/api/src/edi_api/api/v1,TC-API-001,AT-19,Test,BE-01,Frontend,Not written
+API-002,Error envelope,Must,Baseline,Project rule 4,,,,apps/api/src/edi_api/api/v1,TC-API-002,AT-11;AT-14,Test,BE-01,Frontend,Not written
+API-003,Pagination,Must,Baseline,FS §9,,,,apps/api/src/edi_api/api/v1,TC-API-003,AT-06;AT-08,Test,BE-01,,Not written
+API-004,Idempotency,Must,Baseline,Project rule 10,,,,apps/api/src/edi_api/api/v1,TC-API-004,AT-05;AT-11,Test,BE-01,,Not written
+API-005,Asynchronous operations,Must,Baseline,FS §11.3,,,,apps/api/src/edi_api/api/v1,TC-API-005,AT-03;AT-13,Test,BE-03,Frontend,Not written
+MLQ-001,Evaluation dataset,Must,Proposed (CR-009),FS §6.2; CR-009,CR-009,D-02,,packages/ml/src/edi_ml/evaluation,TC-MLQ-001,AT-22,Inspection,ML-04,RAG+KG,Not written
+MLQ-002,Retrieval recall,Must,Baseline,FS S07,,,S07,packages/ml/src/edi_ml/evaluation,TC-MLQ-002,AT-22,Test,RAG-03,,Not written
+MLQ-003,Hit rate,Must,Proposed (CR-006),CR-006,CR-006,D-10,,packages/ml/src/edi_ml/evaluation,TC-MLQ-003,AT-22,Test,RAG-03,,Not written
+MLQ-004,Citation validity,Must,Baseline,FS S04,,,S04,packages/rag/src/edi_rag/citations,TC-MLQ-004,AT-22,Test,RAG-05,,Not written
+MLQ-005,Citation support precision,Must,Baseline,FS S05,,,S05,packages/ml/src/edi_ml/evaluation,TC-MLQ-005,AT-22,Analysis,RAG-05,,Not written
+MLQ-006,Answer faithfulness,Must,Proposed (CR-006),CR-006,CR-006,D-10,,packages/ml/src/edi_ml/evaluation,TC-MLQ-006,AT-22,Analysis,RAG-05,,Not written
+MLQ-007,Abstention,Must,Baseline,FS S06,,,S06,packages/ml/src/edi_ml/evaluation,TC-MLQ-007,AT-22,Test,RAG-05,,Not written
+MLQ-008,False abstention,Must,Proposed (CR-006),CR-006,CR-006,D-10,,packages/ml/src/edi_ml/evaluation,TC-MLQ-008,AT-22,Test,RAG-05,,Not written
+MLQ-009,Topic review,Must,Baseline,FS S09,,,S09,packages/ml/src/edi_ml/evaluation,TC-MLQ-009,AT-07;AT-22,Analysis,ML-04,,Not written
+MLQ-010,Graph quality,Must,Baseline; value pending D-10,FS S08,,D-10,S08,packages/ml/src/edi_ml/evaluation,TC-MLQ-010,AT-22,Analysis,KG-02,,Not written
+MLQ-011,Evaluation record,Must,Baseline,FS §6,,,,packages/ml/src/edi_ml/evaluation,TC-MLQ-011,AT-22,Test,ML-04,RAG+KG,Not written
+FR-LLM-001,Selectable provider,Should,Proposed (CR-010),Directory guide §1; CR-010,CR-010,D-02,,packages/llm/src/edi_llm/providers,TC-FR-LLM-001,AT-11,Test,RAG-05,Backend,Not written
+FR-SRCH-004,Reranking,Should,Proposed (CR-011),Directory guide §3; CR-011,CR-011,D-02,,packages/rag/src/edi_rag/reranking,TC-FR-SRCH-004,AT-08;AT-22,Test,RAG-04,,Not written
+NFR-MNT-005,Provider-neutral model interface,Must,Baseline,FS §2.1; Directory guide §5,,,,packages/llm/src/edi_llm/interfaces.py,TC-NFR-MNT-005,AT-19,Test and inspection,RAG-05,,Not written
